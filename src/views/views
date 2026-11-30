@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>TechOS - Gestão de Ordens de Serviço</title>
+</head>
+<body>
+    <h1>Bem-vindo ao Sistema TechOS</h1>
+    <p>Sprint 2: Estrutura MVC e POO configurada com sucesso!</p>
+</body>
+</html>
