@@ -23,4 +23,25 @@ class OrdemServicoController {
     }
 }
 
-module.exports = new OrdemServicoController();
+module.exports = new OrdemServicoController();class OrdemServicoController {
+    constructor() {
+        this.ordens = [];
+    }
+
+    adicionarOrdem(cliente, equipamento, problema) {
+        const novaOS = {
+            id: this.ordens.length + 1,
+            cliente: cliente,
+            equipamento: equipamento,
+            problema: problema,
+            status: "Aberta",
+            data: new Date().toLocaleDateString("pt-BR")
+        };
+        this.ordens.push(novaOS);
+        return novaOS;
+    }
+
+    listarOrdens() {
+        return this.ordens;
+    }
+}

@@ -6,11 +6,31 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Bem-vindo ao Sistema TechOS</h1>
-    <p>Sprint 3: Layout estilizado e organizado com sucesso!</p>
-    
-    <button>Nova Ordem de Serviço</button>
+    <div class="container">
+        <header>
+            <h1>Bem-vindo ao Sistema TechOS</h1>
+            <p>Painel de Controle e Gestão de Ordens de Serviço</p>
+        </header>
 
+        <section class="card-formulario">
+            <h2>Nova Ordem de Serviço</h2>
+            <form id="form-os">
+                <input type="text" id="cliente" placeholder="Nome do Cliente" required>
+                <input type="text" id="equipamento" placeholder="Equipamento (ex: Notebook Dell)" required>
+                <textarea id="problema" placeholder="Descreva o problema técnico..." rows="3" required></textarea>
+                <button type="submit">Registrar Ordem de Serviço</button>
+            </form>
+        </section>
+
+        <section class="lista-os">
+            <h2>Ordens Registradas</h2>
+            <div id="container-ordens">
+                <p class="vazio">Nenhuma Ordem de Serviço registrada ainda.</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="../controllers/OrdemServicoController.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
