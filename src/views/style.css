@@ -40,3 +40,33 @@ button {
 button:hover {
     background-color: #003358;
 }
+.badge.concluida {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.acoes-os {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+}
+
+.btn-concluir {
+    background-color: #16a34a;
+    padding: 8px 12px;
+    font-size: 0.85rem;
+}
+
+.btn-concluir:hover {
+    background-color: #15803d;
+}
+
+.btn-excluir {
+    background-color: #dc2626;
+    padding: 8px 12px;
+    font-size: 0.85rem;
+}
+
+.btn-excluir:hover {
+    background-color: #b91c1c;
+}
